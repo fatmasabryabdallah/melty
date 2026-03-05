@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ميلتي - المنيو</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["system-ui", "ui-sans-serif", "Tahoma", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                50: "#fff7ed",
+                100: "#ffedd5",
+                500: "#f97316",
+                600: "#ea580c",
+                700: "#c2410c",
+              },
+              cocoa: {
+                800: "#3b1f16",
+                900: "#2b140d",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans bg-gradient-to-b from-cocoa-900 via-cocoa-800 to-black text-slate-50">
+    <!-- Navbar -->
+    <header
+      class="sticky top-0 z-20 bg-cocoa-900/95 backdrop-blur border-b border-orange-900/40"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-6"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-primary-600 to-amber-400 flex items-center justify-center text-2xl shadow-lg shadow-orange-900/50"
+          >
+            🍔
+          </div>
+          <div>
+            <a href="index.html" class="block">
+              <h1 class="text-lg font-extrabold tracking-tight">ميلتي</h1>
+            </a>
+            <p class="text-[11px] text-orange-100">
+              أكل معمول بمزاج.. و&nbsp;ميلتي ما تتنسيش
+            </p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-4 text-sm">
+          <a href="index.html" class="text-orange-100 hover:text-white transition"
+            >الرئيسية</a
+          >
+          <a
+            href="menu.html"
+            class="px-3 py-1.5 rounded-full bg-primary-600 text-white shadow-sm"
+            >المنيو</a
+          >
+          <a
+            href="menu.html#build"
+            class="text-orange-100 hover:text-white transition"
+            >اصنع طلبك</a
+          >
+          <a
+            href="track.html"
+            class="text-orange-100 hover:text-white transition"
+            >تتبع طلبك</a
+          >
+          <a
+            href="index.html#gallery-section"
+            class="text-orange-100 hover:text-white transition"
+            >لحظات ميلتي</a
+          >
+          <a href="about.html" class="text-orange-100 hover:text-white transition"
+            >حكايتنا</a
+          >
+          <a href="contact.html" class="text-orange-100 hover:text-white transition"
+            >تواصل معنا</a
+          >
+          <a href="app.html" class="text-orange-100 hover:text-white transition"
+            >التطبيق</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main
+      class="max-w-6xl mx-auto px-4 sm:px-6 py-8 grid lg:grid-cols-[2fr,1fr] gap-8"
+    >
+      <!-- Menu + filters -->
+      <section id="build">
+        <!-- Hero -->
+        <div
+          class="mb-6 rounded-3xl bg-gradient-to-l from-orange-700 via-primary-600 to-amber-500 text-white p-6 sm:p-8 flex flex-col sm:flex-row items-center gap-6 shadow-xl shadow-orange-900/40 border border-orange-500/40"
+        >
+          <div class="flex-1">
+            <h2 class="text-2xl sm:text-3xl font-extrabold mb-2">
+              كل لقمة من ميلتي 🍟
+            </h2>
+            <p class="text-sm sm:text-base text-orange-100 mb-4">
+              اختاري من منيو ميلتي بين برجر، بيتزا، حلويات ومشروبات، والسلة
+              تحسب لك كل حاجة تلقائيًا.
+            </p>
+            <div class="flex flex-wrap gap-3 text-xs sm:text-sm">
+              <span
+                class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/10 border border-white/20"
+              >
+                ⏱ توصيل سريع
+              </span>
+              <span
+                class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/10 border border-white/20"
+              >
+                ⭐ جودة مضمونة
+              </span>
+              <span
+                class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-white/10 border border-white/20"
+              >
+                💳 دفع عند الاستلام (تجريبي)
+              </span>
+            </div>
+          </div>
+          <div
+            class="w-32 h-32 sm:w-40 sm:h-40 rounded-3xl bg-white/10 border border-white/30 flex items-center justify-center shadow-inner"
+          >
+            <div
+              class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl bg-white text-cocoa-900 flex flex-col items-center justify-center gap-1 text-xs"
+            >
+              <span class="text-lg">🍔</span>
+              <span class="font-bold">طلب اليوم</span>
+              <span class="text-[11px] text-slate-500">برجر دبل تشيز</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Filters -->
+        <div
+          class="mb-4 flex flex-wrap items-center justify-between gap-3 border border-orange-900/40 bg-cocoa-900/80 backdrop-blur rounded-2xl px-3 py-2"
+        >
+          <div class="flex flex-wrap gap-2 text-xs sm:text-sm">
+            <button
+              data-filter="all"
+              class="filter-btn px-3 py-1.5 rounded-full bg-primary-600 text-white"
+            >
+              الكل
+            </button>
+            <button
+              data-filter="burgers"
+              class="filter-btn px-3 py-1.5 rounded-full bg-cocoa-800 text-orange-100 hover:bg-cocoa-900"
+            >
+              ساندوتشات
+            </button>
+            <button
+              data-filter="pizzas"
+              class="filter-btn px-3 py-1.5 rounded-full bg-cocoa-800 text-orange-100 hover:bg-cocoa-900"
+            >
+              بيتزا
+            </button>
+            <button
+              data-filter="desserts"
+              class="filter-btn px-3 py-1.5 rounded-full bg-cocoa-800 text-orange-100 hover:bg-cocoa-900"
+            >
+              حلويات
+            </button>
+            <button
+              data-filter="drinks"
+              class="filter-btn px-3 py-1.5 rounded-full bg-cocoa-800 text-orange-100 hover:bg-cocoa-900"
+            >
+              مشروبات
+            </button>
+          </div>
+
+          <div
+            class="flex items-center gap-2 text-xs sm:text-sm text-orange-100/80"
+          >
+            <span>ترتيب حسب:</span>
+            <select
+              id="sortSelect"
+              class="text-xs sm:text-sm rounded-full border border-orange-700 px-2.5 py-1 bg-cocoa-900 text-orange-100 focus:outline-none focus:ring-2 focus:ring-primary-500"
+            >
+              <option value="popular">الأكثر طلبًا</option>
+              <option value="price-asc">السعر (من الأقل للأعلى)</option>
+              <option value="price-desc">السعر (من الأعلى للأقل)</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Menu grid -->
+        <div
+          id="menuContainer"
+          class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4"
+        ></div>
+      </section>
+
+      <!-- Cart -->
+      <aside
+        id="cartPanel"
+        class="lg:sticky lg:top-24 h-fit lg:max-h-[80vh] flex flex-col gap-3 bg-cocoa-900/90 border border-orange-900/60 rounded-3xl p-4 shadow-lg shadow-black/60"
+      >
+        <div class="flex items-center justify-between gap-2 mb-1">
+          <h3
+            class="text-base font-semibold text-orange-50 flex items-center gap-1"
+          >
+            <span>سلة الطلبات</span>
+            <span
+              id="cartSmallCount"
+              class="text-xs px-2 py-0.5 rounded-full bg-cocoa-800 text-orange-100"
+              >0 منتج</span
+            >
+          </h3>
+          <button
+            id="clearCartBtn"
+            class="text-xs text-orange-300 hover:text-orange-200 disabled:text-cocoa-800"
+            disabled
+          >
+            مسح السلة
+          </button>
+        </div>
+
+        <div
+          id="cartItems"
+          class="flex-1 space-y-2 max-h-64 overflow-y-auto pr-1"
+        >
+          <p class="text-xs text-orange-200/70">
+            السلة فاضية. ابدئي بإضافة وجبتك المفضلة.
+          </p>
+        </div>
+
+        <div class="pt-3 border-t border-orange-800 space-y-2">
+          <div
+            class="flex items-center justify-between text-xs text-orange-100/80"
+          >
+            <span>المجموع الفرعي</span>
+            <span id="subtotalAmount" class="font-semibold text-orange-50"
+              >0 ج.م</span
+            >
+          </div>
+          <div
+            class="flex items-center justify-between text-xs text-orange-100/80"
+          >
+            <span>خدمة (5%)</span>
+            <span id="serviceAmount">0 ج.م</span>
+          </div>
+          <div class="flex items-center justify-between text-sm font-bold">
+            <span>الإجمالي</span>
+            <span id="totalAmount" class="text-amber-300">0 ج.م</span>
+          </div>
+        </div>
+
+        <button
+          id="checkoutBtn"
+          class="mt-2 w-full inline-flex items-center justify-center gap-2 rounded-2xl bg-primary-600 text-white py-2.5 text-sm font-semibold shadow-sm hover:bg-primary-700 disabled:bg-cocoa-800 disabled:text-orange-500/40 disabled:shadow-none transition"
+          disabled
+        >
+          <span>إتمام الطلب (تجريبي)</span>
+          <span class="text-xs px-2 py-0.5 rounded-full bg-black/20"
+            >لن يتم دفع حقيقي</span
+          >
+        </button>
+      </aside>
+    </main>
+
+    <!-- Order modal -->
+    <div
+      id="orderModal"
+      class="hidden fixed inset-0 z-30 bg-black/70 backdrop-blur-sm flex items-center justify-center px-4"
+    >
+      <div
+        class="max-w-md w-full bg-cocoa-900 rounded-3xl shadow-2xl p-5 space-y-4 border border-orange-800"
+      >
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h3 class="text-lg font-bold text-orange-50 mb-1">
+              تم تسجيل طلبك بنجاح 🎉
+            </h3>
+            <p class="text-xs text-orange-100/80">
+              هذا مثال تدريبي، لن يتم إرسال الطلب فعليًا، لكن تقدري تعدّلي الكود
+              لاحقًا لربطه بباك إند حقيقي.
+            </p>
+          </div>
+          <button
+            id="closeModalBtn"
+            class="w-7 h-7 inline-flex items-center justify-center rounded-full bg-cocoa-800 text-orange-100 hover:bg-cocoa-700 text-xs"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div
+          id="orderSummary"
+          class="max-h-52 overflow-y-auto border border-orange-900 rounded-2xl p-3 text-xs space-y-1 bg-cocoa-800"
+        ></div>
+
+        <div class="flex justify-end gap-2 pt-2">
+          <button
+            id="modalDoneBtn"
+            class="px-4 py-1.5 rounded-full text-xs bg-primary-600 text-white hover:bg-primary-700"
+          >
+            تمام، شكراً
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Icons font -->
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@400"
+    />
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+

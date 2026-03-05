@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ميلتي - أكل معمول بمزاج</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["system-ui", "ui-sans-serif", "Tahoma", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                50: "#fff7ed",
+                100: "#ffedd5",
+                500: "#f97316",
+                600: "#ea580c",
+                700: "#c2410c",
+              },
+              cocoa: {
+                800: "#3b1f16",
+                900: "#2b140d",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="font-sans bg-gradient-to-b from-cocoa-900 via-cocoa-800 to-black text-slate-50"
+  >
+    <!-- Navbar -->
+    <header
+      class="sticky top-0 z-20 bg-cocoa-900/95 backdrop-blur border-b border-orange-900/40"
+    >
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-6"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-primary-600 to-amber-400 flex items-center justify-center text-2xl shadow-lg shadow-orange-900/50"
+          >
+            🍔
+          </div>
+          <div>
+            <a href="index.html" class="block">
+              <h1 class="text-lg font-extrabold tracking-tight">ميلتي</h1>
+            </a>
+            <p class="text-[11px] text-orange-100">
+              أكل معمول بمزاج.. و&nbsp;ميلتي ما تتنسيش
+            </p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-4 text-sm">
+          <a
+            href="index.html"
+            class="px-3 py-1.5 rounded-full bg-primary-600 text-white shadow-sm"
+            >الرئيسية</a
+          >
+          <a href="menu.html" class="text-orange-100 hover:text-white transition"
+            >المنيو</a
+          >
+          <a
+            href="menu.html#build"
+            class="text-orange-100 hover:text-white transition"
+            >اصنع طلبك</a
+          >
+          <a
+            href="track.html"
+            class="text-orange-100 hover:text-white transition"
+            >تتبع طلبك</a
+          >
+          <a
+            href="index.html#gallery-section"
+            class="text-orange-100 hover:text-white transition"
+            >لحظات ميلتي</a          >
+          <a href="about.html" class="text-orange-100 hover:text-white transition"
+            >حكايتنا</a
+          >
+          <a href="contact.html" class="text-orange-100 hover:text-white transition"
+            >تواصل معنا</a
+          >
+          <a href="app.html" class="text-orange-100 hover:text-white transition"
+            >التطبيق</a
+          >
+        </nav>
+
+        <a
+          href="#"
+          class="hidden sm:inline-flex items-center gap-2 rounded-full border border-orange-500/70 bg-orange-500/10 text-xs text-orange-100 px-3 py-1.5 hover:bg-orange-500/20 transition"
+        >
+          <span>تحميل التطبيق</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero section -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-10 space-y-10">
+      <section class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="space-y-4">
+          <p class="text-xs text-orange-200 flex items-center gap-1">
+            <span>⏱</span>
+            <span>أكلك يوصل لك بسرعة و سخن</span>
+          </p>
+          <h2
+            class="text-3xl sm:text-4xl font-extrabold leading-relaxed text-orange-50"
+          >
+            كل لقمة من ميلتي
+            <span class="text-amber-300">تزود مودك</span>
+          </h2>
+          <p class="text-sm sm:text-base text-orange-100/80">
+            اختاري ساندوتشك أو بيتزا أو حلو المود، وسيبي علينا الباقي. من أول
+            الطلب لحد ما يوصل باب بيتك وإنتِ متطمنة.
+          </p>
+
+          <div class="flex flex-wrap gap-3">
+            <a
+              href="menu.html"
+              class="inline-flex items-center justify-center gap-2 rounded-full bg-primary-600 text-white px-5 py-2.5 text-sm font-semibold shadow-lg shadow-orange-900/40 hover:bg-primary-700"
+            >
+              أطلبي دلوقتي
+            </a>
+            <a
+              href="track.html"
+              class="inline-flex items-center justify-center gap-2 rounded-full bg-cocoa-900 text-orange-100 px-5 py-2.5 text-sm border border-orange-700 hover:bg-cocoa-800"
+            >
+              تتبعي طلبك
+            </a>
+          </div>
+
+          <div class="grid grid-cols-3 gap-3 text-xs text-orange-100/80 pt-4">
+            <div class="rounded-2xl bg-cocoa-900/70 border border-orange-900/60 p-3">
+              <p class="text-lg mb-1">15 دقيقة</p>
+              <p>متوسط وقت تحضير الطلب</p>
+            </div>
+            <div class="rounded-2xl bg-cocoa-900/70 border border-orange-900/60 p-3">
+              <p class="text-lg mb-1">+50 صنف</p>
+              <p>ساندوتشات، بيتزا و حلويات</p>
+            </div>
+            <div class="rounded-2xl bg-cocoa-900/70 border border-orange-900/60 p-3">
+              <p class="text-lg mb-1">4.9 ⭐</p>
+              <p>تقييم عملائنا على التجربة</p>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="relative h-72 sm:h-80 rounded-3xl bg-gradient-to-br from-orange-700 via-primary-600 to-amber-400 shadow-2xl shadow-black/50 overflow-hidden"
+        >
+          <div
+            class="absolute inset-4 rounded-3xl bg-black/10 border border-amber-300/40 flex flex-col justify-between p-4"
+          >
+            <div class="flex items-center justify-between text-xs text-orange-50">
+              <span class="px-2 py-1 rounded-full bg-black/20"
+                >طلب ميلتي مميز</span
+              >
+              <span>جاهز خلال 12 دقيقة</span>
+            </div>
+            <div class="space-y-2 text-sm">
+              <p class="font-semibold">ساندوتش ميلتي دبل</p>
+              <p class="text-xs text-orange-50/90">
+                لحم، جبنة، صوص ميلتي السري، وكل الإضافات اللي بتحبيها.
+              </p>
+            </div>
+            <div class="flex items-center justify-between text-sm">
+              <span class="font-bold text-amber-100">155 ج.م</span>
+              <a
+                href="menu.html"
+                class="px-3 py-1.5 rounded-full bg-black/30 text-xs text-amber-100 border border-amber-200/40"
+                >شوّفي باقي المنيو</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gallery section -->
+      <section id="gallery-section" class="space-y-4">
+        <div class="flex items-center gap-2 mb-1">
+          <span class="text-lg">📸</span>
+          <h3 class="text-lg font-bold text-orange-50">لحظات ميلتي</h3>
+        </div>
+        <p class="text-xs text-orange-100/80">
+          شكلي هنا معرض صور للأكلات واللحظات الجميلة، تقدري بعدين تبدلي الصور
+          بصور المطعم الحقيقية.
+        </p>
+        <div
+          class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4"
+        >
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=600&q=80"
+              alt="بيتزا"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=600&q=80"
+              alt="برجر"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80"
+              alt="ساندوتشات"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80"
+              alt="طاولة أكل"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&w=600&q=80"
+              alt="حلو"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=600&q=80"
+              alt="بطاطس ومشروب"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80"
+              alt="كافيه"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+          <figure
+            class="overflow-hidden rounded-3xl bg-cocoa-900/80 border border-orange-900/60"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80"
+              alt="إفطار"
+              class="w-full h-32 sm:h-40 object-cover hover:scale-105 transition-transform duration-300"
+            />
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-orange-900/50 mt-6">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-orange-100/80"
+      >
+        <p>© ميلتي - نسخة تدريبية للتصميم فقط.</p>
+        <p>تقدري تعدّلي الصفحات وتضيفي اللي يناسب مشروعك.</p>
+      </div>
+    </footer>
+  </body>
+</html>
+

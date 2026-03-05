@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ميلتي - حكايتنا</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["system-ui", "ui-sans-serif", "Tahoma", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                50: "#fff7ed",
+                100: "#ffedd5",
+                500: "#f97316",
+                600: "#ea580c",
+                700: "#c2410c",
+              },
+              cocoa: {
+                800: "#3b1f16",
+                900: "#2b140d",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="font-sans bg-gradient-to-b from-cocoa-900 via-cocoa-800 to-black text-slate-50 min-h-screen flex flex-col"
+  >
+    <header
+      class="sticky top-0 z-20 bg-cocoa-900/95 backdrop-blur border-b border-orange-900/40"
+    >
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-6"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-primary-600 to-amber-400 flex items-center justify-center text-2xl shadow-lg shadow-orange-900/50"
+          >
+            🧡
+          </div>
+          <div>
+            <a href="index.html" class="block">
+              <h1 class="text-lg font-extrabold tracking-tight">ميلتي</h1>
+            </a>
+            <p class="text-[11px] text-orange-100">
+              حكايتنا مع كل لقمة
+            </p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-4 text-sm">
+          <a href="index.html" class="text-orange-100 hover:text-white transition"
+            >الرئيسية</a
+          >
+          <a href="menu.html" class="text-orange-100 hover:text-white transition"
+            >المنيو</a
+          >
+          <a
+            href="menu.html#build"
+            class="text-orange-100 hover:text-white transition"
+            >اصنع طلبك</a
+          >
+          <a href="track.html" class="text-orange-100 hover:text-white transition"
+            >تتبع طلبك</a
+          >
+          <a
+            href="index.html#gallery-section"
+            class="text-orange-100 hover:text-white transition"
+            >لحظات ميلتي</a
+          >
+          <a
+            href="about.html"
+            class="px-3 py-1.5 rounded-full bg-primary-600 text-white shadow-sm"
+            >حكايتنا</a
+          >
+          <a href="contact.html" class="text-orange-100 hover:text-white transition"
+            >تواصل معنا</a
+          >
+          <a href="app.html" class="text-orange-100 hover:text-white transition"
+            >التطبيق</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-6">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-orange-50 mb-2">
+          حكايتنا مع ميلتي
+        </h2>
+        <p class="text-sm text-orange-100/80 leading-relaxed">
+          ميلتي بدأت من فكرة بسيطة: إن كل لقمة تتاكل تكون متحضّرة بحب، وتكمل
+          مزاج اليوم مش بس تشبع الجوع. الصفحة دي تدريبية، لكن تقدري تكتبي فيها
+          حكاية المطعم الحقيقية: البداية، فريق الشيفات، سر التتبيلات، ورحلة كل
+          فرع من الفروع.
+        </p>
+
+        <div
+          class="grid md:grid-cols-3 gap-4 text-xs text-orange-100/85 mt-4"
+        >
+          <div
+            class="rounded-2xl bg-cocoa-900/80 border border-orange-900/60 p-4"
+          >
+            <h3 class="font-semibold mb-1">رؤية ميلتي</h3>
+            <p>
+              نخلي كل طلب تجربة لطيفة من أول ما يتعمل لحد ما يوصل، مع ثبات في
+              الجودة وطعم يفضل في الذاكرة.
+            </p>
+          </div>
+          <div
+            class="rounded-2xl bg-cocoa-900/80 border border-orange-900/60 p-4"
+          >
+            <h3 class="font-semibold mb-1">مكونات حقيقية</h3>
+            <p>
+              هنا هتكتبي عن نوعية المكونات، طريقة التحضير، والاهتمام بالتفاصيل
+              في كل لقمة.
+            </p>
+          </div>
+          <div
+            class="rounded-2xl bg-cocoa-900/80 border border-orange-900/60 p-4"
+          >
+            <h3 class="font-semibold mb-1">تجربة عميل مختلفة</h3>
+            <p>
+              من المنيو، لرحلة الطلب، لخدمة ما بعد الاستلام، تقدري توضحي إيه
+              اللي بيميز ميلتي عن باقي المطاعم.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
+

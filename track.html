@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ميلتي - تتبع طلبك</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["system-ui", "ui-sans-serif", "Tahoma", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                50: "#fff7ed",
+                100: "#ffedd5",
+                500: "#f97316",
+                600: "#ea580c",
+                700: "#c2410c",
+              },
+              cocoa: {
+                800: "#3b1f16",
+                900: "#2b140d",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="font-sans bg-gradient-to-b from-cocoa-900 via-cocoa-800 to-black text-slate-50 min-h-screen flex flex-col"
+  >
+    <!-- Navbar (نفس شكل باقي الصفحات) -->
+    <header
+      class="sticky top-0 z-20 bg-cocoa-900/95 backdrop-blur border-b border-orange-900/40"
+    >
+      <div
+        class="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-6"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-primary-600 to-amber-400 flex items-center justify-center text-2xl shadow-lg shadow-orange-900/50"
+          >
+            📍
+          </div>
+          <div>
+            <a href="index.html" class="block">
+              <h1 class="text-lg font-extrabold tracking-tight">ميلتي</h1>
+            </a>
+            <p class="text-[11px] text-orange-100">
+              تابعي طلبك مع ميلتي وخلي بالك رايق
+            </p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-4 text-sm">
+          <a href="index.html" class="text-orange-100 hover:text-white transition"
+            >الرئيسية</a
+          >
+          <a href="menu.html" class="text-orange-100 hover:text-white transition"
+            >المنيو</a
+          >
+          <a
+            href="menu.html#build"
+            class="text-orange-100 hover:text-white transition"
+            >اصنع طلبك</a
+          >
+          <a
+            href="track.html"
+            class="px-3 py-1.5 rounded-full bg-primary-600 text-white shadow-sm"
+            >تتبع طلبك</a
+          >
+          <a
+            href="index.html#gallery-section"
+            class="text-orange-100 hover:text-white transition"
+            >لحظات ميلتي</a
+          >
+          <a href="about.html" class="text-orange-100 hover:text-white transition"
+            >حكايتنا</a
+          >
+          <a href="contact.html" class="text-orange-100 hover:text-white transition"
+            >تواصل معنا</a
+          >
+          <a href="app.html" class="text-orange-100 hover:text-white transition"
+            >التطبيق</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <!-- Track content -->
+    <main class="flex-1 flex items-center justify-center px-4 sm:px-6 py-10">
+      <div
+        class="w-full max-w-xl rounded-3xl bg-cocoa-900/90 border border-amber-500/40 p-6 sm:p-8 shadow-2xl shadow-black/60"
+      >
+        <div class="mb-5 text-center space-y-2">
+          <p class="text-xs text-orange-100/80">تتبع لغوصتك</p>
+          <h2 class="text-2xl font-extrabold text-orange-50">
+            اعرف طلبك وصل لفين
+          </h2>
+          <p class="text-xs text-orange-100/80">
+            دخل رقم الطلب المكتوب في رسالة الواتساب أو الإيصال، وهنقول لك آخر
+            تحديث.
+          </p>
+        </div>
+
+        <form id="trackForm" class="space-y-4">
+          <label class="block text-xs text-orange-100/90 mb-1" for="orderId">
+            رقم الطلب
+          </label>
+          <div class="flex flex-col sm:flex-row gap-3">
+            <input
+              id="orderId"
+              type="text"
+              inputmode="numeric"
+              placeholder="مثال: 4532"
+              class="flex-1 rounded-2xl bg-black/30 border border-orange-900 px-3 py-2 text-sm text-orange-50 placeholder:text-orange-200/40 focus:outline-none focus:ring-2 focus:ring-primary-500"
+            />
+            <button
+              type="submit"
+              class="sm:w-28 inline-flex items-center justify-center rounded-2xl bg-primary-600 text-white px-4 py-2 text-sm font-semibold hover:bg-primary-700"
+            >
+              تتبع
+            </button>
+          </div>
+          <p id="errorMsg" class="text-[11px] text-rose-300 hidden">
+            من فضلك دخلي رقم طلب صحيح مكوَّن من أرقام.
+          </p>
+        </form>
+
+        <div
+          id="statusBox"
+          class="mt-6 hidden rounded-2xl bg-black/20 border border-orange-900 px-4 py-3 text-xs text-orange-100/90 space-y-1"
+        >
+          <p id="statusTitle" class="font-semibold"></p>
+          <p id="statusText"></p>
+          <p class="text-[11px] text-orange-200/70 pt-1">
+            ملاحظة: الصفحة تدريبية فقط، تقدري توصلّيها بباك إند حقيقي بعدين.
+          </p>
+        </div>
+
+        <div class="mt-4 text-[11px] text-center text-orange-100/70">
+          <a href="menu.html" class="underline hover:text-amber-200">
+            رجوع للمنيو
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const form = document.getElementById("trackForm");
+      const orderInput = document.getElementById("orderId");
+      const errorMsg = document.getElementById("errorMsg");
+      const statusBox = document.getElementById("statusBox");
+      const statusTitle = document.getElementById("statusTitle");
+      const statusText = document.getElementById("statusText");
+
+      form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const value = orderInput.value.trim();
+
+        if (!value || !/^[0-9]+$/.test(value)) {
+          errorMsg.classList.remove("hidden");
+          statusBox.classList.add("hidden");
+          return;
+        }
+
+        errorMsg.classList.add("hidden");
+
+        const lastDigit = Number(value[value.length - 1]);
+        let status;
+
+        if (lastDigit <= 3) {
+          status = {
+            title: "طلبك تحت التحضير 👨‍🍳",
+            text: "الشيف بيظبط لغوصتك دلوقتي، وهنبدأ الشحن خلال دقائق بسيطة.",
+          };
+        } else if (lastDigit <= 6) {
+          status = {
+            title: "الطلب خرج للتسليم 🚗",
+            text: "الكابتن طالع بالطريق ليك، خليكِ متابعة الموبايل لأي مكالمة.",
+          };
+        } else {
+          status = {
+            title: "تم تسليم الطلب ✅",
+            text: "استمتعي بلغوصتك، ويسعدنا تشاركي تجربتك معانا على السوشيال.",
+          };
+        }
+
+        statusTitle.textContent = status.title;
+        statusText.textContent = status.text;
+        statusBox.classList.remove("hidden");
+      });
+    </script>
+  </body>
+</html>
+

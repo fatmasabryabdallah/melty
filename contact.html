@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ميلتي - تواصل معنا</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["system-ui", "ui-sans-serif", "Tahoma", "sans-serif"],
+            },
+            colors: {
+              primary: {
+                50: "#fff7ed",
+                100: "#ffedd5",
+                500: "#f97316",
+                600: "#ea580c",
+                700: "#c2410c",
+              },
+              cocoa: {
+                800: "#3b1f16",
+                900: "#2b140d",
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="font-sans bg-gradient-to-b from-cocoa-900 via-cocoa-800 to-black text-slate-50 min-h-screen flex flex-col"
+  >
+    <header
+      class="sticky top-0 z-20 bg-cocoa-900/95 backdrop-blur border-b border-orange-900/40"
+    >
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-6"
+      >
+        <div class="flex items-center gap-3">
+          <div
+            class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-primary-600 to-amber-400 flex items-center justify-center text-2xl shadow-lg shadow-orange-900/50"
+          >
+            📞
+          </div>
+          <div>
+            <a href="index.html" class="block">
+              <h1 class="text-lg font-extrabold tracking-tight">ميلتي</h1>
+            </a>
+            <p class="text-[11px] text-orange-100">
+              سيبي لنا سطر، نرد عليك
+            </p>
+          </div>
+        </div>
+
+        <nav class="hidden md:flex items-center gap-4 text-sm">
+          <a href="index.html" class="text-orange-100 hover:text-white transition"
+            >الرئيسية</a
+          >
+          <a href="menu.html" class="text-orange-100 hover:text-white transition"
+            >المنيو</a
+          >
+          <a
+            href="menu.html#build"
+            class="text-orange-100 hover:text-white transition"
+            >اصنع طلبك</a
+          >
+          <a href="track.html" class="text-orange-100 hover:text-white transition"
+            >تتبع طلبك</a
+          >
+          <a
+            href="index.html#gallery-section"
+            class="text-orange-100 hover:text-white transition"
+            >لحظات ميلتي</a
+          >
+          <a href="about.html" class="text-orange-100 hover:text-white transition"
+            >حكايتنا</a
+          >
+          <a
+            href="contact.html"
+            class="px-3 py-1.5 rounded-full bg-primary-600 text-white shadow-sm"
+            >تواصل معنا</a
+          >
+          <a href="app.html" class="text-orange-100 hover:text-white transition"
+            >التطبيق</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="max-w-5xl mx-auto px-4 sm:px-6 py-10 grid md:grid-cols-2 gap-8">
+        <div class="space-y-4">
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-orange-50">
+            تواصلي مع فريق ميلتي
+          </h2>
+          <p class="text-sm text-orange-100/80 leading-relaxed">
+            الصفحة دي تدريبية، لكن تقدري تستعمليها عشان العملاء يبعتوا استفسارات،
+            اقتراحات، أو شكاوى. بعدين ممكن توصلّي الفورم بباك إند أو خدمة إيميل.
+          </p>
+
+          <div class="space-y-2 text-xs text-orange-100/85">
+            <p>📍 العنوان: اكتبي هنا عنوان الفرع الرئيسي.</p>
+            <p>☎ الهاتف: يضاف لاحقًا</p>
+            <p>📱 واتساب: يضاف لاحقًا</p>
+          </div>
+        </div>
+
+        <form
+          class="rounded-3xl bg-cocoa-900/90 border border-orange-900/60 p-5 space-y-3 text-xs"
+        >
+          <div>
+            <label class="block mb-1" for="name">الاسم</label>
+            <input
+              id="name"
+              type="text"
+              class="w-full rounded-2xl bg-black/30 border border-orange-900 px-3 py-2 text-xs text-orange-50 placeholder:text-orange-200/40 focus:outline-none focus:ring-2 focus:ring-primary-500"
+              placeholder="اكتبي اسمك الأول"
+            />
+          </div>
+          <div>
+            <label class="block mb-1" for="phone">رقم الموبايل</label>
+            <input
+              id="phone"
+              type="tel"
+              class="w-full rounded-2xl bg-black/30 border border-orange-900 px-3 py-2 text-xs text-orange-50 placeholder:text-orange-200/40 focus:outline-none focus:ring-2 focus:ring-primary-500"
+              placeholder="هيتم إضافة رقم الموبايل هنا لاحقًا"
+            />
+          </div>
+          <div>
+            <label class="block mb-1" for="message">رسالتك</label>
+            <textarea
+              id="message"
+              rows="4"
+              class="w-full rounded-2xl bg-black/30 border border-orange-900 px-3 py-2 text-xs text-orange-50 placeholder:text-orange-200/40 focus:outline-none focus:ring-2 focus:ring-primary-500 resize-none"
+              placeholder="قوليلنا حابة تقولي إيه لفريق ميلتي..."
+            ></textarea>
+          </div>
+          <button
+            type="button"
+            class="w-full mt-2 inline-flex items-center justify-center rounded-2xl bg-primary-600 text-white px-4 py-2 text-sm font-semibold hover:bg-primary-700"
+          >
+            إرسال (تجريبي)
+          </button>
+          <p class="text-[11px] text-orange-200/70 mt-1">
+            الزر ده شكلي فقط الآن، تقدري تربطيه بباك إند أو خدمة إرسال واتساب أو
+            إيميل لما تحبي.
+          </p>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
+
